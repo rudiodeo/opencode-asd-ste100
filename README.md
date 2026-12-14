@@ -10,7 +10,7 @@ The plugin does two things:
 ## Install
 
 ```sh
-opencode plugin add github:caiiiycuk/opencode-asd-ste100#main
+opencode plugin add github:rudiodeo/opencode-asd-ste100#main
 ```
 
 OpenCode follows the `main` branch and installs updates on startup and every 24 hours.
